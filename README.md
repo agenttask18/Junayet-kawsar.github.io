@@ -19,4 +19,4 @@ python3 -m http.server 8080
 
 ## GitHub Pages
 
-Push to `agenttask18/agenttask18.github.io` on the `main` branch to publish directly at `https://agenttask18.github.io/`.
+Push to `agenttask18/Junayet-kawsar.github.io` on the `main` branch (`/` root) to publish via GitHub Pages at `https://agenttask18.github.io/Junayet-kawsar.github.io/`.
