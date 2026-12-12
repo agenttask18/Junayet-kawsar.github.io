@@ -14,8 +14,15 @@
   --cherry-3: #AD5E71;
   --line: rgba(26, 18, 22, 0.14);
   --edge: rgba(26, 18, 22, 0.86);
-  --font-d: 'Archivo', 'Helvetica Neue', Arial, sans-serif;
+  --font-d: 'Anton', 'Arial Narrow', 'Helvetica Neue', sans-serif;
+  --font-b: 'Inter', 'Helvetica Neue', Arial, sans-serif;
   --font-m: 'JetBrains Mono', ui-monospace, 'SFMono-Regular', monospace;
+  --fs-hero: clamp(3.4rem, 8.2vw, 7.25rem);
+  --fs-name: clamp(1.55rem, 3.6vw, 2.9rem);
+  --fs-h2: clamp(2.6rem, 6vw, 5.25rem);
+  --fs-h3: clamp(1.7rem, 3.4vw, 2.9rem);
+  --fs-body: clamp(1rem, 1.2vw, 1.13rem);
+  --fs-meta: 0.66rem;
   --ease: cubic-bezier(0.19, 1, 0.22, 1);
   --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
 }
@@ -41,10 +48,11 @@ html {
 }
 
 body {
-  font-family: var(--font-d);
+  font-family: var(--font-b);
   background: var(--paper);
   color: var(--ink);
-  line-height: 1.6;
+  font-size: var(--fs-body);
+  line-height: 1.65;
   overflow-x: hidden;
   -webkit-font-smoothing: antialiased;
   text-rendering: optimizeLegibility;
@@ -130,9 +138,11 @@ button:focus-visible {
   gap: 9px;
   color: var(--ink);
   text-decoration: none;
-  font-weight: 800;
-  font-size: 1.02rem;
-  letter-spacing: -0.02em;
+  font-family: var(--font-d);
+  font-weight: 400;
+  font-size: 1.15rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
 }
 
 .brand__star {
@@ -190,14 +200,29 @@ button:focus-visible {
 }
 
 .nav a {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 7px;
   color: var(--ink);
   text-decoration: none;
-  font-family: var(--font-m);
-  font-size: 0.68rem;
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
   position: relative;
   padding: 4px 0;
+}
+
+.nav__num {
+  font-family: var(--font-m);
+  font-size: 0.62rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  color: var(--cherry);
+}
+
+.nav__txt {
+  font-family: var(--font-b);
+  font-size: 0.82rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
 }
 
 .nav a::after {
@@ -307,11 +332,38 @@ button:focus-visible {
   color: #fff;
 }
 
+.hero__name {
+  font-family: var(--font-d);
+  font-size: var(--fs-name);
+  font-weight: 400;
+  line-height: 0.95;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+  color: var(--ink);
+  margin-bottom: 14px;
+}
+
+.hero__name-split {
+  display: inline-block;
+  width: 0.32em;
+}
+
+.hero__title {
+  font-family: var(--font-d);
+  font-size: var(--fs-hero);
+  font-weight: 400;
+  line-height: 0.88;
+  letter-spacing: 0.005em;
+  text-transform: uppercase;
+  margin-bottom: 26px;
+}
+
 .title {
-  font-size: clamp(3.2rem, 7.3vw, 7rem);
-  font-weight: 800;
-  line-height: 0.83;
-  letter-spacing: -0.055em;
+  font-family: var(--font-d);
+  font-size: var(--fs-hero);
+  font-weight: 400;
+  line-height: 0.88;
+  letter-spacing: 0.005em;
   margin-bottom: 26px;
 }
 
@@ -319,6 +371,16 @@ button:focus-visible {
   display: block;
   overflow: hidden;
   padding-bottom: 0.04em;
+}
+
+.hero__title .title__mask {
+  border-bottom: 1px solid var(--line);
+  padding-bottom: 0.08em;
+  margin-bottom: 0.04em;
+}
+
+.hero__title .title__mask:last-child {
+  border-bottom: none;
 }
 
 .title__word {
@@ -358,9 +420,10 @@ button:focus-visible {
 }
 
 .sub {
-  max-width: 45ch;
-  font-size: clamp(0.94rem, 1.15vw, 1.03rem);
-  line-height: 1.68;
+  max-width: 42ch;
+  font-family: var(--font-b);
+  font-size: clamp(1rem, 1.25vw, 1.12rem);
+  line-height: 1.65;
   color: var(--ink-2);
   margin-bottom: 30px;
 }
@@ -760,17 +823,19 @@ button:focus-visible {
 
 .sec-index {
   font-family: var(--font-m);
-  font-size: 0.66rem;
+  font-size: 0.72rem;
+  font-weight: 600;
   letter-spacing: 0.12em;
   color: var(--cherry);
 }
 
 .sec-head h2 {
-  font-size: clamp(2rem, 4.4vw, 3.4rem);
-  font-weight: 800;
-  line-height: 0.95;
-  letter-spacing: -0.045em;
-  text-transform: lowercase;
+  font-family: var(--font-d);
+  font-size: var(--fs-h2);
+  font-weight: 400;
+  line-height: 0.92;
+  letter-spacing: 0.01em;
+  text-transform: uppercase;
 }
 
 .sec-note {
@@ -851,18 +916,22 @@ button:focus-visible {
 }
 
 .panel h3 {
-  font-size: clamp(1.5rem, 2.7vw, 2.15rem);
-  font-weight: 700;
-  line-height: 1.08;
-  letter-spacing: -0.03em;
-  max-width: 20ch;
+  font-family: var(--font-d);
+  font-size: var(--fs-h3);
+  font-weight: 400;
+  line-height: 1;
+  letter-spacing: 0.01em;
+  text-transform: uppercase;
+  max-width: 22ch;
 }
 
 .panel p {
   margin-top: 16px;
   max-width: 56ch;
+  font-family: var(--font-b);
   color: var(--ink-2);
-  font-size: 0.98rem;
+  font-size: 1.02rem;
+  line-height: 1.65;
 }
 
 .cert-list {
@@ -876,8 +945,10 @@ button:focus-visible {
 .cert-list li {
   position: relative;
   padding-left: 20px;
+  font-family: var(--font-b);
   color: var(--ink-2);
-  font-size: 0.96rem;
+  font-size: 1rem;
+  line-height: 1.6;
 }
 
 .cert-list li::before {
@@ -962,8 +1033,11 @@ button:focus-visible {
 }
 
 .ch__name {
-  font-weight: 600;
-  font-size: 0.95rem;
+  font-family: var(--font-d);
+  font-weight: 400;
+  font-size: 1.15rem;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
 }
 
 .ch__val {
@@ -998,11 +1072,12 @@ button:focus-visible {
 }
 
 .contact__title {
-  font-size: clamp(2.7rem, 7.6vw, 6.4rem);
-  font-weight: 800;
-  line-height: 0.88;
-  letter-spacing: -0.055em;
-  text-transform: lowercase;
+  font-family: var(--font-d);
+  font-size: clamp(2.9rem, 8vw, 7rem);
+  font-weight: 400;
+  line-height: 0.9;
+  letter-spacing: 0.005em;
+  text-transform: uppercase;
 }
 
 .contact__title em {
@@ -1134,9 +1209,14 @@ button:focus-visible {
     gap: 14px;
   }
 
-  .title {
-    font-size: clamp(2.9rem, 14vw, 4.4rem);
+  .title,
+  .hero__title {
+    font-size: clamp(3rem, 13.5vw, 4.6rem);
     margin-bottom: 22px;
+  }
+
+  .hero__name {
+    font-size: clamp(1.7rem, 7.5vw, 2.4rem);
   }
 
   .chips {
