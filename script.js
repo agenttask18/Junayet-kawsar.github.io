@@ -332,7 +332,7 @@ if (canvas) {
       ctx.quadraticCurveTo(curve.ctrl.x, curve.ctrl.y, curve.end.x, curve.end.y);
 
       if (curve.dark) {
-        ctx.strokeStyle = 'rgba(4, 0, 90, 0.32)';
+        ctx.strokeStyle = 'rgba(58, 0, 16, 0.34)';
         ctx.lineWidth = 1.4;
       } else if (curve.accent) {
         ctx.strokeStyle = 'rgba(255, 255, 255, 0.62)';

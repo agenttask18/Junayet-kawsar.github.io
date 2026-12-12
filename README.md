@@ -1,11 +1,11 @@
 # Junayet Kawsar (`JunayetKawsar`)
 
-Personal static website built with a blue-on-paper halftone collage aesthetic, an animated canvas vector bloom, and modular vanilla HTML, CSS, and JavaScript.
+Personal static website built with a cherry-velvet-on-paper halftone collage aesthetic, an animated canvas vector bloom, and modular vanilla HTML, CSS, and JavaScript.
 
 ## Structure
 
 - `index.html` — Semantic page markup (Hero, Workspace Banner, Interactive Dossier, Direct Channels)
-- `styles.css` — Paper/blue/ink design tokens, responsive layout, and GPU-composited animations
+- `styles.css` — Cherry-velvet/off-white/ink design tokens, responsive layout, and GPU-composited animations
 - `script.js` — Dynamic `<canvas>` bloom, live pointer/clock telemetry, tab switching, and clipboard copy
 - `assets/portrait.jpg` — Workspace banner portrait
 

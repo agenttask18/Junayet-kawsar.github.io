@@ -3,15 +3,15 @@
    ========================================================= */
 
 :root {
-  --paper: #f2f2ec;
-  --paper-2: #e7e7de;
-  --white: #ffffff;
-  --ink: #0a0a0c;
-  --ink-2: #34342f;
-  --muted: #6b6b63;
-  --blue: #1200ff;
-  --blue-2: #5a68ff;
-  --sky: #2f6bff;
+  --paper: #f7f4ef;
+  --paper-2: #ece6de;
+  --white: #fffdfa;
+  --ink: #140f12;
+  --ink-2: #3a3237;
+  --muted: #6f6469;
+  --cherry: #8a0f2d;
+  --cherry-2: #e58ba0;
+  --cherry-3: #b02a45;
   --line: rgba(10, 10, 12, 0.14);
   --edge: rgba(10, 10, 12, 0.86);
   --font-d: 'Archivo', 'Helvetica Neue', Arial, sans-serif;
@@ -29,7 +29,7 @@
 }
 
 ::selection {
-  background: var(--blue);
+  background: var(--cherry);
   color: #fff;
 }
 
@@ -57,7 +57,7 @@ img {
 
 a:focus-visible,
 button:focus-visible {
-  outline: 2px solid var(--blue);
+  outline: 2px solid var(--cherry);
   outline-offset: 3px;
 }
 
@@ -91,7 +91,7 @@ button:focus-visible {
   z-index: 70;
   height: 2px;
   width: 0;
-  background: var(--blue);
+  background: var(--cherry);
   transition: width 90ms linear;
 }
 
@@ -110,7 +110,7 @@ button:focus-visible {
   position: sticky;
   top: 0;
   z-index: 60;
-  background: rgba(242, 242, 236, 0.86);
+  background: rgba(247, 244, 239, 0.86);
   backdrop-filter: blur(12px);
   -webkit-backdrop-filter: blur(12px);
   border-bottom: 1px solid var(--edge);
@@ -136,7 +136,7 @@ button:focus-visible {
 }
 
 .brand__star {
-  color: var(--blue);
+  color: var(--cherry);
   transition: transform 520ms var(--ease);
 }
 
@@ -170,7 +170,7 @@ button:focus-visible {
 .hud__dot {
   width: 6px;
   height: 6px;
-  background: var(--blue);
+  background: var(--cherry);
   animation: pulse 2.4s infinite;
 }
 
@@ -179,9 +179,9 @@ button:focus-visible {
 }
 
 @keyframes pulse {
-  0% { box-shadow: 0 0 0 0 rgba(18, 0, 255, 0.45); }
-  70% { box-shadow: 0 0 0 8px rgba(18, 0, 255, 0); }
-  100% { box-shadow: 0 0 0 0 rgba(18, 0, 255, 0); }
+  0% { box-shadow: 0 0 0 0 rgba(138, 15, 45, 0.45); }
+  70% { box-shadow: 0 0 0 8px rgba(138, 15, 45, 0); }
+  100% { box-shadow: 0 0 0 0 rgba(138, 15, 45, 0); }
 }
 
 .nav {
@@ -207,7 +207,7 @@ button:focus-visible {
   right: 0;
   bottom: 0;
   height: 1.5px;
-  background: var(--blue);
+  background: var(--cherry);
   transform: scaleX(0);
   transform-origin: right;
   transition: transform 280ms var(--ease);
@@ -242,7 +242,7 @@ button:focus-visible {
   font-size: 0.8rem;
   font-weight: 600;
   line-height: 1;
-  color: var(--blue);
+  color: var(--cherry);
   pointer-events: none;
   user-select: none;
 }
@@ -278,7 +278,7 @@ button:focus-visible {
 .eyebrow__line {
   width: 28px;
   height: 1px;
-  background: var(--blue);
+  background: var(--cherry);
 }
 
 .chips {
@@ -301,9 +301,9 @@ button:focus-visible {
   white-space: nowrap;
 }
 
-.chip--blue {
-  background: var(--blue);
-  border-color: var(--blue);
+.chip--cherry {
+  background: var(--cherry);
+  border-color: var(--cherry);
   color: #fff;
 }
 
@@ -327,8 +327,8 @@ button:focus-visible {
   animation-delay: var(--d, 0ms);
 }
 
-.title__word--blue {
-  color: var(--blue);
+.title__word--cherry {
+  color: var(--cherry);
   position: relative;
 }
 
@@ -337,7 +337,7 @@ button:focus-visible {
   width: 0.19em;
   height: 0.19em;
   margin-left: 0.05em;
-  color: var(--blue);
+  color: var(--cherry);
   vertical-align: 0.06em;
   animation: starSpin 14s linear infinite;
 }
@@ -390,7 +390,7 @@ button:focus-visible {
 }
 
 .btn--fill {
-  background: var(--blue);
+  background: var(--cherry);
   color: #fff;
   box-shadow: 4px 4px 0 var(--ink);
 }
@@ -446,7 +446,7 @@ button:focus-visible {
   border-left: 1px solid var(--edge);
   background:
     radial-gradient(120% 90% at 88% 12%, rgba(255, 255, 255, 0.4) 0%, rgba(255, 255, 255, 0) 46%),
-    linear-gradient(148deg, #0a00cf 0%, #1500ff 34%, #3f5bff 64%, #b9d5ff 100%);
+    linear-gradient(148deg, #3c0211 0%, #7a0d2a 34%, #b02a45 64%, #edc4c2 100%);
 }
 
 .visual canvas {
@@ -635,7 +635,7 @@ button:focus-visible {
 }
 
 .ticker__star {
-  color: var(--blue-2);
+  color: var(--cherry-2);
   font-size: 0.62rem;
 }
 
@@ -660,7 +660,7 @@ button:focus-visible {
   position: relative;
   aspect-ratio: 21 / 9;
   overflow: hidden;
-  background: var(--blue);
+  background: var(--cherry);
 }
 
 .frame__media img {
@@ -668,7 +668,7 @@ button:focus-visible {
   height: 100%;
   object-fit: cover;
   object-position: center 56%;
-  filter: grayscale(1) contrast(1.22) brightness(1.9);
+  filter: grayscale(1) contrast(1.2) brightness(2.15);
   transform: scale(1.015);
   transition: filter 900ms var(--ease), transform 1200ms var(--ease);
 }
@@ -676,9 +676,9 @@ button:focus-visible {
 .frame__tint {
   position: absolute;
   inset: 0;
-  background: var(--blue);
+  background: var(--cherry);
   mix-blend-mode: multiply;
-  opacity: 0.72;
+  opacity: 0.62;
   transition: opacity 900ms var(--ease);
   pointer-events: none;
 }
@@ -762,7 +762,7 @@ button:focus-visible {
   font-family: var(--font-m);
   font-size: 0.66rem;
   letter-spacing: 0.12em;
-  color: var(--blue);
+  color: var(--cherry);
 }
 
 .sec-head h2 {
@@ -825,7 +825,7 @@ button:focus-visible {
 }
 
 .tab[aria-selected="true"] {
-  background: var(--blue);
+  background: var(--cherry);
   color: #fff;
 }
 
@@ -885,7 +885,7 @@ button:focus-visible {
   position: absolute;
   left: 0;
   top: -1px;
-  color: var(--blue);
+  color: var(--cherry);
   font-size: 0.7rem;
 }
 
@@ -944,7 +944,7 @@ button:focus-visible {
   position: absolute;
   inset: 0;
   z-index: 0;
-  background: var(--blue);
+  background: var(--cherry);
   transform: translateY(101%);
   transition: transform 340ms var(--ease);
 }
@@ -1007,7 +1007,7 @@ button:focus-visible {
 
 .contact__title em {
   font-style: normal;
-  color: var(--blue);
+  color: var(--cherry);
   margin-left: 0.1em;
 }
 
@@ -1025,13 +1025,13 @@ button:focus-visible {
   font-size: clamp(0.8rem, 1.5vw, 1rem);
   color: var(--ink);
   text-decoration: none;
-  border-bottom: 2px solid var(--blue);
+  border-bottom: 2px solid var(--cherry);
   padding-bottom: 3px;
   transition: color 180ms ease, border-color 180ms ease;
 }
 
 .contact__mail:hover {
-  color: var(--blue);
+  color: var(--cherry);
 }
 
 .contact__actions {
@@ -1062,7 +1062,7 @@ button:focus-visible {
 }
 
 .footer__top:hover {
-  color: var(--blue);
+  color: var(--cherry);
 }
 
 /* ---------- Scroll reveal ---------- */
