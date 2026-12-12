@@ -3,17 +3,17 @@
    ========================================================= */
 
 :root {
-  --paper: #f7f4ef;
-  --paper-2: #ece6de;
-  --white: #fffdfa;
-  --ink: #140f12;
-  --ink-2: #3a3237;
-  --muted: #6f6469;
-  --cherry: #8a0f2d;
-  --cherry-2: #e58ba0;
-  --cherry-3: #b02a45;
-  --line: rgba(10, 10, 12, 0.14);
-  --edge: rgba(10, 10, 12, 0.86);
+  --paper: #EDE3E6;
+  --paper-2: #DCD2D6;
+  --white: #FAF7F8;
+  --ink: #1A1216;
+  --ink-2: #3D2E34;
+  --muted: #665258;
+  --cherry: #6B081A;
+  --cherry-2: #E3A3B2;
+  --cherry-3: #AD5E71;
+  --line: rgba(26, 18, 22, 0.14);
+  --edge: rgba(26, 18, 22, 0.86);
   --font-d: 'Archivo', 'Helvetica Neue', Arial, sans-serif;
   --font-m: 'JetBrains Mono', ui-monospace, 'SFMono-Regular', monospace;
   --ease: cubic-bezier(0.19, 1, 0.22, 1);
@@ -68,7 +68,7 @@ button:focus-visible {
   inset: 0;
   z-index: 0;
   pointer-events: none;
-  background-image: radial-gradient(rgba(10, 10, 12, 0.16) 1px, transparent 1.2px);
+  background-image: radial-gradient(rgba(26, 18, 22, 0.16) 1px, transparent 1.2px);
   background-size: 22px 22px;
   opacity: 0.55;
 }
@@ -110,7 +110,7 @@ button:focus-visible {
   position: sticky;
   top: 0;
   z-index: 60;
-  background: rgba(247, 244, 239, 0.86);
+  background: rgba(237, 227, 230, 0.86);
   backdrop-filter: blur(12px);
   -webkit-backdrop-filter: blur(12px);
   border-bottom: 1px solid var(--edge);
@@ -175,13 +175,13 @@ button:focus-visible {
 }
 
 .hud__sep {
-  color: rgba(10, 10, 12, 0.28);
+  color: rgba(26, 18, 22, 0.28);
 }
 
 @keyframes pulse {
-  0% { box-shadow: 0 0 0 0 rgba(138, 15, 45, 0.45); }
-  70% { box-shadow: 0 0 0 8px rgba(138, 15, 45, 0); }
-  100% { box-shadow: 0 0 0 0 rgba(138, 15, 45, 0); }
+  0% { box-shadow: 0 0 0 0 rgba(107, 8, 26, 0.45); }
+  70% { box-shadow: 0 0 0 8px rgba(107, 8, 26, 0); }
+  100% { box-shadow: 0 0 0 0 rgba(107, 8, 26, 0); }
 }
 
 .nav {
@@ -435,7 +435,7 @@ button:focus-visible {
   font-size: 0.58rem;
   letter-spacing: 0.14em;
   text-transform: uppercase;
-  color: rgba(10, 10, 12, 0.34);
+  color: rgba(26, 18, 22, 0.34);
 }
 
 /* ---------- Hero visual / canvas bloom ---------- */
@@ -446,7 +446,7 @@ button:focus-visible {
   border-left: 1px solid var(--edge);
   background:
     radial-gradient(120% 90% at 88% 12%, rgba(255, 255, 255, 0.4) 0%, rgba(255, 255, 255, 0) 46%),
-    linear-gradient(148deg, #3c0211 0%, #7a0d2a 34%, #b02a45 64%, #edc4c2 100%);
+    linear-gradient(148deg, #36040D 0%, #6B081A 44%, #AD5E71 76%, #EDE3E6 100%);
 }
 
 .visual canvas {
