@@ -1,12 +1,12 @@
-# Junayet Kawsar (`agenttask18`)
+# Junayet Kawsar (`JunayetKawsar`)
 
-Personal static website built with a light phosphor Vectorheart aesthetic, canvas vector-spline telemetry, and modular vanilla HTML, CSS, and JavaScript.
+Personal static website built with a blue-on-paper halftone collage aesthetic, an animated canvas vector bloom, and modular vanilla HTML, CSS, and JavaScript.
 
 ## Structure
 
 - `index.html` — Semantic page markup (Hero, Workspace Banner, Interactive Dossier, Direct Channels)
-- `styles.css` — Light Phosphor Olive design tokens, responsive layout, and GPU-composited animations
-- `script.js` — Dynamic `<canvas>` spline ribbons, live pointer/clock telemetry, tab switching, and clipboard copy
+- `styles.css` — Paper/blue/ink design tokens, responsive layout, and GPU-composited animations
+- `script.js` — Dynamic `<canvas>` bloom, live pointer/clock telemetry, tab switching, and clipboard copy
 - `assets/portrait.jpg` — Workspace banner portrait
 
 ## Local Preview
@@ -15,8 +15,12 @@ Open `index.html` directly or serve the folder with any static server:
 
 ```bash
 python3 -m http.server 8080
+# or
+npx serve .
 ```
 
 ## GitHub Pages
 
-Push to `agenttask18/Junayet-kawsar.github.io` on the `main` branch (`/` root) to publish via GitHub Pages at `https://agenttask18.github.io/Junayet-kawsar.github.io/`.
+Push to `JunayetKawsar/Junayet-kawsar.github.io` on the `main` branch (`/` root) to publish via GitHub Pages.
+
+Once the repository is renamed to `JunayetKawsar.github.io`, the site is served at `https://junayetkawsar.github.io/`.
