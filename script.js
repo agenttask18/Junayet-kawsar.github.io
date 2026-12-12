@@ -317,9 +317,9 @@ if (canvas) {
     const originY = h * (0.5 + (py - 0.5) * 0.08);
 
     const glow = ctx.createRadialGradient(originX, originY, 0, originX, originY, Math.max(w, h) * 0.62);
-    glow.addColorStop(0, 'rgba(255, 255, 255, 0.24)');
-    glow.addColorStop(0.32, 'rgba(255, 255, 255, 0.06)');
-    glow.addColorStop(1, 'rgba(255, 255, 255, 0)');
+    glow.addColorStop(0, 'rgba(255, 48, 56, 0.22)');
+    glow.addColorStop(0.32, 'rgba(255, 48, 56, 0.05)');
+    glow.addColorStop(1, 'rgba(255, 48, 56, 0)');
     ctx.fillStyle = glow;
     ctx.fillRect(0, 0, w, h);
 
@@ -332,13 +332,13 @@ if (canvas) {
       ctx.quadraticCurveTo(curve.ctrl.x, curve.ctrl.y, curve.end.x, curve.end.y);
 
       if (curve.dark) {
-        ctx.strokeStyle = 'rgba(54, 4, 13, 0.34)';
+        ctx.strokeStyle = 'rgba(16, 16, 16, 0.42)';
         ctx.lineWidth = 1.4;
       } else if (curve.accent) {
-        ctx.strokeStyle = 'rgba(255, 255, 255, 0.62)';
+        ctx.strokeStyle = 'rgba(16, 16, 16, 0.62)';
         ctx.lineWidth = 1.5;
       } else {
-        ctx.strokeStyle = 'rgba(255, 255, 255, 0.22)';
+        ctx.strokeStyle = 'rgba(16, 16, 16, 0.3)';
         ctx.lineWidth = 0.8;
       }
       ctx.stroke();
@@ -347,7 +347,7 @@ if (canvas) {
     // Orbital rings
     ctx.save();
     ctx.translate(originX, originY);
-    ctx.strokeStyle = 'rgba(255, 255, 255, 0.34)';
+    ctx.strokeStyle = 'rgba(16, 16, 16, 0.38)';
     ctx.lineWidth = 1;
     ctx.setLineDash([3, 7]);
     ctx.rotate(t * 0.12);
@@ -366,12 +366,12 @@ if (canvas) {
       const curve = curves[packet.curve % curves.length];
       const point = quadPoint(curve.start, curve.ctrl, curve.end, packet.progress);
 
-      ctx.fillStyle = 'rgba(255, 255, 255, 0.2)';
+      ctx.fillStyle = 'rgba(255, 48, 56, 0.45)';
       ctx.beginPath();
       ctx.arc(point.x, point.y, 5.5, 0, Math.PI * 2);
       ctx.fill();
 
-      ctx.fillStyle = 'rgba(255, 255, 255, 0.95)';
+      ctx.fillStyle = 'rgba(16, 16, 16, 0.95)';
       ctx.beginPath();
       ctx.arc(point.x, point.y, 1.7, 0, Math.PI * 2);
       ctx.fill();

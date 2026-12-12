@@ -3,19 +3,20 @@
    ========================================================= */
 
 :root {
-  --paper: #EDE3E6;
-  --paper-2: #DCD2D6;
-  --white: #FAF7F8;
-  --ink: #1A1216;
-  --ink-2: #3D2E34;
-  --muted: #665258;
-  --cherry: #6B081A;
-  --cherry-2: #E3A3B2;
-  --cherry-3: #AD5E71;
-  --line: rgba(26, 18, 22, 0.14);
-  --edge: rgba(26, 18, 22, 0.86);
+  --paper: #101010;
+  --paper-2: #101010;
+  --white: #FF3038;
+  --ink: #FF3038;
+  --ink-2: rgba(255, 48, 56, 0.82);
+  --muted: #FF3038;
+  --cherry: #FF3038;
+  --cherry-2: #FF3038;
+  --cherry-3: #FF3038;
+  --line: rgba(255, 48, 56, 0.25);
+  --edge: rgba(255, 48, 56, 0.92);
   --font-d: 'Anton', 'Arial Narrow', 'Helvetica Neue', sans-serif;
   --font-b: 'Inter', 'Helvetica Neue', Arial, sans-serif;
+  --font-g: 'Space Grotesk', 'Inter', sans-serif;
   --font-m: 'JetBrains Mono', ui-monospace, 'SFMono-Regular', monospace;
   --fs-hero: clamp(3.4rem, 8.2vw, 7.25rem);
   --fs-name: clamp(1.55rem, 3.6vw, 2.9rem);
@@ -37,7 +38,7 @@
 
 ::selection {
   background: var(--cherry);
-  color: #fff;
+  color: #101010;
 }
 
 html {
@@ -76,7 +77,7 @@ button:focus-visible {
   inset: 0;
   z-index: 0;
   pointer-events: none;
-  background-image: radial-gradient(rgba(26, 18, 22, 0.16) 1px, transparent 1.2px);
+  background-image: radial-gradient(rgba(255, 48, 56, 0.16) 1px, transparent 1.2px);
   background-size: 22px 22px;
   opacity: 0.55;
 }
@@ -118,7 +119,7 @@ button:focus-visible {
   position: sticky;
   top: 0;
   z-index: 60;
-  background: rgba(237, 227, 230, 0.86);
+  background: rgba(8, 8, 8, 0.88);
   backdrop-filter: blur(12px);
   -webkit-backdrop-filter: blur(12px);
   border-bottom: 1px solid var(--edge);
@@ -185,13 +186,13 @@ button:focus-visible {
 }
 
 .hud__sep {
-  color: rgba(26, 18, 22, 0.28);
+  color: rgba(255, 48, 56, 0.28);
 }
 
 @keyframes pulse {
-  0% { box-shadow: 0 0 0 0 rgba(107, 8, 26, 0.45); }
-  70% { box-shadow: 0 0 0 8px rgba(107, 8, 26, 0); }
-  100% { box-shadow: 0 0 0 0 rgba(107, 8, 26, 0); }
+  0% { box-shadow: 0 0 0 0 rgba(255, 48, 56, 0.45); }
+  70% { box-shadow: 0 0 0 8px rgba(255, 48, 56, 0); }
+  100% { box-shadow: 0 0 0 0 rgba(255, 48, 56, 0); }
 }
 
 .nav {
@@ -329,7 +330,7 @@ button:focus-visible {
 .chip--cherry {
   background: var(--cherry);
   border-color: var(--cherry);
-  color: #fff;
+  color: #101010;
 }
 
 .hero__name {
@@ -454,7 +455,7 @@ button:focus-visible {
 
 .btn--fill {
   background: var(--cherry);
-  color: #fff;
+  color: #101010;
   box-shadow: 4px 4px 0 var(--ink);
 }
 
@@ -498,7 +499,7 @@ button:focus-visible {
   font-size: 0.58rem;
   letter-spacing: 0.14em;
   text-transform: uppercase;
-  color: rgba(26, 18, 22, 0.34);
+  color: rgba(255, 48, 56, 0.34);
 }
 
 /* ---------- Hero visual / canvas bloom ---------- */
@@ -508,8 +509,8 @@ button:focus-visible {
   overflow: hidden;
   border-left: 1px solid var(--edge);
   background:
-    radial-gradient(120% 90% at 88% 12%, rgba(255, 255, 255, 0.4) 0%, rgba(255, 255, 255, 0) 46%),
-    linear-gradient(148deg, #36040D 0%, #6B081A 44%, #AD5E71 76%, #EDE3E6 100%);
+    radial-gradient(120% 90% at 88% 12%, rgba(255, 48, 56, 0.35) 0%, rgba(255, 48, 56, 0) 46%),
+    linear-gradient(148deg, #101010 0%, #FF3038 82%, #FF3038 100%);
 }
 
 .visual canvas {
@@ -553,7 +554,7 @@ button:focus-visible {
   right: 0;
   width: 46%;
   height: 42%;
-  background-image: radial-gradient(rgba(255, 255, 255, 0.7) 1.1px, transparent 1.2px);
+  background-image: radial-gradient(rgba(16, 16, 16, 0.55) 1.1px, transparent 1.2px);
   background-size: 7px 7px;
   opacity: 0.55;
   pointer-events: none;
@@ -568,7 +569,7 @@ button:focus-visible {
   width: clamp(48px, 6vw, 82px);
   height: auto;
   z-index: 2;
-  filter: drop-shadow(3px 3px 0 rgba(255, 255, 255, 0.85));
+  filter: drop-shadow(3px 3px 0 rgba(16, 16, 16, 0.9));
   transition: transform 320ms var(--ease-out);
   animation: starFloat 7s ease-in-out infinite alternate;
 }
@@ -587,7 +588,7 @@ button:focus-visible {
   font-size: 0.58rem;
   letter-spacing: 0.2em;
   text-transform: uppercase;
-  color: rgba(255, 255, 255, 0.9);
+  color: #FF3038;
 }
 
 .stamp {
@@ -623,7 +624,7 @@ button:focus-visible {
   gap: 12px;
   padding: 9px 13px 8px;
   background: var(--ink);
-  color: #fff;
+  color: #101010;
   font-family: var(--font-m);
   font-size: 0.56rem;
   letter-spacing: 0.12em;
@@ -749,7 +750,7 @@ button:focus-visible {
 .frame__halftone {
   position: absolute;
   inset: 0;
-  background-image: radial-gradient(rgba(255, 255, 255, 0.55) 1px, transparent 1.1px);
+  background-image: radial-gradient(rgba(255, 48, 56, 0.5) 1px, transparent 1.1px);
   background-size: 6px 6px;
   mix-blend-mode: overlay;
   opacity: 0.5;
@@ -772,7 +773,7 @@ button:focus-visible {
 }
 
 .frame:hover .frame__media img {
-  filter: grayscale(0) contrast(1.05) brightness(1.34) saturate(1.18);
+  filter: grayscale(1) contrast(1.08) brightness(1.18);
   transform: scale(1.035);
 }
 
@@ -782,7 +783,7 @@ button:focus-visible {
 }
 
 .frame:active .frame__media img {
-  filter: grayscale(0) contrast(1.05) brightness(1.34) saturate(1.18);
+  filter: grayscale(1) contrast(1.08) brightness(1.18);
 }
 
 .frame:active .frame__tint,
@@ -891,7 +892,7 @@ button:focus-visible {
 
 .tab[aria-selected="true"] {
   background: var(--cherry);
-  color: #fff;
+  color: #101010;
 }
 
 .panel {
@@ -1049,7 +1050,7 @@ button:focus-visible {
 
 .ch:hover .ch__name,
 .ch:hover .ch__val {
-  color: #fff;
+  color: #101010;
 }
 
 /* ---------- Contact ---------- */
@@ -1327,3 +1328,83 @@ button:focus-visible {
     animation: none;
   }
 }
+
+/* ---------- Arcade brutalism dark adaptation ---------- */
+
+html { color-scheme: dark; }
+
+.topbar { border-bottom-color: var(--edge); }
+.brand { color: var(--ink); }
+.hud__sep { color: rgba(255, 48, 56, 0.35); }
+
+.copy { color: #101010; }
+.copy .eyebrow { color: rgba(16, 16, 16, 0.82); }
+.copy .sub { color: rgba(16, 16, 16, 0.88); font-family: var(--font-g); }
+.copy__meta { color: rgba(17, 17, 17, 0.45); }
+.chip { background: #101010; color: #FF3038; }
+.chip--cherry { background: var(--cherry); color: #101010; }
+.hero__name { color: #101010; }
+
+.btn--wire { background: #101010; color: #FF3038; border-color: #101010; }
+.btn--wire:hover { background: #FF3038; color: #101010; }
+.copy .btn--wire { background: #FF3038; color: #101010; }
+.copy .btn--wire:hover { background: #101010; color: #FF3038; }
+
+.panel { color: #101010; }
+.panel p { color: rgba(16, 16, 16, 0.88); }
+.cert-list li { color: rgba(16, 16, 16, 0.88); }
+.cert-list strong { color: #101010; }
+
+.channels { color: #101010; }
+.channels__head { background: #101010; color: #FF3038; }
+.ch { color: #101010; }
+.ch__val { color: rgba(16, 16, 16, 0.82); }
+.ch:hover .ch__name, .ch:hover .ch__val { color: #101010; }
+
+.visual__caption { background: #101010; color: #FF3038; }
+.frame__bar { background: #101010; color: #FF3038; }
+.ticker { background: var(--cherry); color: #101010; }
+.ticker__star { color: #101010; }
+.stamp { background: #FF3038; }
+.contact__mail { font-family: var(--font-g); }
+
+/* ---------- Red/black poster fixes ---------- */
+
+.copy .title__word--cherry { color: #101010; }
+.copy .eyebrow__line { background: #101010; }
+.copy .btn--wire { background: transparent; }
+.stamp__text { fill: #101010; }
+.tab[aria-selected="true"] { color: #101010; }
+.btn--fill { box-shadow: 4px 4px 0 #101010; }
+.btn--fill:hover { box-shadow: 6px 6px 0 #101010; }
+.btn--fill:active { box-shadow: 2px 2px 0 #101010; }
+.contact__title em { text-decoration: underline; text-decoration-thickness: 0.06em; text-underline-offset: 0.1em; }
+
+.barcode {
+  position: relative;
+  height: 36px;
+  margin-bottom: 34px;
+  background: repeating-linear-gradient(90deg, #101010 0 2px, transparent 2px 5px, #101010 5px 6px, transparent 6px 10px, #101010 10px 13px, transparent 13px 16px, #101010 16px 17px, transparent 17px 21px);
+}
+
+.barcode__code {
+  position: absolute;
+  right: 0;
+  bottom: -20px;
+  font-family: var(--font-m);
+  font-size: 0.58rem;
+  letter-spacing: 0.34em;
+  color: #101010;
+}
+
+.contact__bigarrow {
+  display: inline-block;
+  margin-left: 0.18em;
+  font-family: var(--font-d);
+  font-size: 0.72em;
+  line-height: 1;
+  color: #FF3038;
+}
+
+.copy .btn--fill { background: #101010; color: #FF3038; border-color: #101010; }
+.copy .chip--cherry { background: transparent; color: #101010; border-color: #101010; }
